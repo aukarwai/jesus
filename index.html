@@ -18,6 +18,55 @@
 .card{background:rgba(255,255,251,.96);border:1px solid var(--line);border-radius:24px;padding:15px;margin:10px 0;box-shadow:var(--shadow)}.card.soft{background:#fbfff8}.command-card{border-color:rgba(18,201,112,.38);background:linear-gradient(180deg,#fffffb,#f5fff5)}.hero-grid{display:grid;grid-template-columns:1fr 116px;gap:14px;align-items:center}.overline{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}.command{font-family:var(--serif);font-size:36px;line-height:1;font-weight:900;letter-spacing:.08em;color:#0a6335}.answer{font-size:14px;line-height:1.45;margin-top:8px;color:#223328}.targets{font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:7px}.action-stack{display:grid;gap:8px}.big-chip{border-radius:19px;background:#073b22;color:#effff4;font-family:var(--mono);font-size:13px;font-weight:900;text-align:center;padding:15px 8px;letter-spacing:.10em}.tiny{font-size:10px;line-height:1.35;color:var(--muted);text-align:center}.pillrow{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.section-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}h2{font-family:var(--serif);font-size:20px;margin:0 0 10px;color:#0b3c24}.plain{font-size:12px;line-height:1.45;color:#536657;margin-top:10px}.target-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.target{border:1px solid var(--line);background:#fff;border-radius:18px;padding:12px 10px;min-height:76px}.target b{font-family:var(--mono);font-size:18px;color:#083b22;display:block}.target span{font-size:10px;color:var(--muted);line-height:1.3}.target.strong{border-color:rgba(18,201,112,.28);background:#f3fff5}.target.caution{border-color:rgba(183,119,20,.24);background:#fffaf0}.target.deny{border-color:rgba(186,61,50,.25);background:#fff5f2}.runway-line{height:11px;background:#e8f2e7;border-radius:999px;overflow:hidden;margin:8px 0 12px;border:1px solid rgba(6,22,14,.08)}.runway-line div{height:100%;width:0%;background:linear-gradient(90deg,#0e9f55,#12c970);border-radius:999px;transition:width .35s ease}.metrics2,.metrics3,.metrics4{display:grid;gap:8px}.metrics2{grid-template-columns:repeat(2,1fr)}.metrics3{grid-template-columns:repeat(3,1fr)}.metrics4{grid-template-columns:repeat(4,1fr)}.metric{background:#fff;border:1px solid var(--line);border-radius:17px;padding:10px;min-width:0}.metric b{display:block;font-family:var(--mono);font-size:14px;color:#073b22;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.metric span{display:block;font-family:var(--mono);font-size:8.5px;letter-spacing:.10em;text-transform:uppercase;color:var(--muted);margin-top:2px}.split{display:grid;grid-template-columns:1fr 1fr;gap:10px}.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}button{appearance:none;border:1px solid rgba(18,201,112,.45);background:#073b22;color:#effff4;border-radius:16px;padding:12px 10px;font-family:var(--mono);font-size:10px;letter-spacing:.10em;text-transform:uppercase}button.secondary{background:#fff;color:#073b22;border-color:var(--line)}button.danger{background:#fff4f1;color:var(--red);border-color:rgba(186,61,50,.35)}summary{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#073b22;font-weight:800}.log{font-family:var(--mono);font-size:10px;line-height:1.5;max-height:260px;overflow:auto;color:#183220;background:#f7fcf5;border:1px solid var(--line);border-radius:16px;padding:9px}.log div{padding:5px 0;border-bottom:1px solid rgba(16,45,28,.08)}.oktxt{color:#05793d}.warntxt{color:#b77714}.badtxt{color:#ba3d32}.jsonbox{width:100%;min-height:210px;border:1px solid var(--line);border-radius:16px;padding:10px;font-family:var(--mono);font-size:10px;line-height:1.35;background:#07160e;color:#e9fff0}.reservoirTruthCard,#jesusMetaGovernor,#pulseMetaGovernorCard{display:none!important}
 @media(max-width:560px){.app{padding:0 10px}.hero-grid{grid-template-columns:1fr}.microstrip{grid-template-columns:repeat(2,1fr)}.target-grid{grid-template-columns:repeat(2,1fr)}.metrics4{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.command{font-size:31px}.price{font-size:25px}.live-strip{border-radius:20px}.card{border-radius:20px}}
 @media(max-width:360px){.target-grid,.metrics2,.metrics3,.metrics4{grid-template-columns:1fr}.brand{font-size:24px}.command{font-size:28px}}
+
+/* P226.1 mobile overflow seal: Phase 81 Meta Governor */
+#jesus-meta-governor-panel{
+  max-width:680px;
+  margin:10px auto;
+  padding:15px;
+  overflow:hidden;
+  border-color:rgba(18,201,112,.32);
+  background:linear-gradient(180deg,#fffffb,#f5fff5);
+}
+#jesus-meta-governor-panel .label{
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:8px;
+}
+#jesus-meta-governor-panel .command,
+#jesus-meta-governor-status{
+  display:block;
+  width:100%;
+  max-width:100%;
+  font-family:var(--serif);
+  font-size:clamp(18px,5.6vw,30px);
+  line-height:1.08;
+  letter-spacing:.025em;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:break-word;
+  hyphens:auto;
+  color:#0a6335;
+}
+#jesus-meta-governor-panel .answer,
+#jesus-meta-governor-panel .targets,
+#jesus-meta-governor-action{
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:break-word;
+  word-break:normal;
+}
+@media(max-width:560px){
+  #jesus-meta-governor-panel{margin:10px 10px;border-radius:20px;}
+  #jesus-meta-governor-panel .command,#jesus-meta-governor-status{font-size:clamp(17px,5vw,24px);letter-spacing:.015em;}
+}
+@media(max-width:360px){
+  #jesus-meta-governor-panel .command,#jesus-meta-governor-status{font-size:17px;line-height:1.12;letter-spacing:0;}
+}
+
 </style>
 </head>
 <body>
@@ -892,7 +941,13 @@ restoreMemory(); sync(); window.JESUS_P23.logEvent({type:'P159_HARDENED_RECORDER
       }
       const st=document.getElementById('jesus-meta-governor-status');
       const ac=document.getElementById('jesus-meta-governor-action');
-      if(st) st.textContent=g.status||'WAIT';
+      if(st){
+        const rawStatus = g.status||'WAIT';
+        const prettyStatus = rawStatus.replace(/__/g,' · ').replace(/_/g,' ');
+        st.textContent=prettyStatus;
+        st.title=rawStatus;
+        st.setAttribute('data-raw-status', rawStatus);
+      }
       if(ac) ac.textContent=g.action||'Waiting for valid JESUS state.';
     }catch(e){}
   }
